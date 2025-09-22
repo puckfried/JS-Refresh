@@ -1,4 +1,6 @@
 # Javascript Auffrischung
 
-## Basics
+Hier die Übersicht zu unseren bereits behandelten Themen und [der Plan für die kommenden Tage](./01-Primitives/Plan.md)
+
+## Week 1 - Basics
 - [Javascript Primitives](./01-Primitives/PrimitivesSpickzettel.md)
