@@ -1,3 +1,15 @@
+# Aktuell geplant
+
+
+Die Idee dieses Curriculums ist es, die wichtigsten, grundlegenden Webentwicklungs-Skills mit einem Fokus auf JavaScript zu festigen. Natürlich können wir nicht alles wiederholen, aber das Verständnis dieser Kernkonzepte unterstützt *alles*, was du tust. Sobald du die Kernkonzepte kennst, kannst du dein Wissen leicht in jede Richtung erweitern, die du brauchst.
+
+Du findest eine Stellenanzeige, die Vue verlangt? Kein Problem – das kannst du dir an einem Wochenende aneignen, da es ziemlich ähnliche Konzepte wie React hat.
+
+Du findest eine Stellenanzeige, die MongoDB/Mongoose verlangt? Großartig! Ein paar Tage Herumprobieren und du bist startklar – es ist sehr ähnlich zu Sequelize.
+
+Das Gleiche gilt für GitLab, jQuery, Ruby on Rails, PHP, TypeScript … Web- und Softwareentwicklung ist *riesig* und du musst ständig dazulernen. Deshalb sind die Grundlagen und Kernkonzepte so wichtig.
+
+
 Hier ist der aktuelle Plan **(der sich später noch ändern kann, während wir voranschreiten)**:
 
 ---
@@ -79,11 +91,3 @@ Hier ist der aktuelle Plan **(der sich später noch ändern kann, während wir v
 - Full-Stack-Coding-Projekt (Message Board mit User-Logins)  
 
 
-
-Die Idee dieses Curriculums ist es, die wichtigsten, grundlegenden Webentwicklungs-Skills mit einem Fokus auf JavaScript zu festigen. Natürlich können wir nicht alles wiederholen, aber das Verständnis dieser Kernkonzepte unterstützt *alles*, was du tust. Sobald du die Kernkonzepte kennst, kannst du dein Wissen leicht in jede Richtung erweitern, die du brauchst.
-
-Du findest eine Stellenanzeige, die Vue verlangt? Kein Problem – das kannst du dir an einem Wochenende aneignen, da es ziemlich ähnliche Konzepte wie React hat.
-
-Du findest eine Stellenanzeige, die MongoDB/Mongoose verlangt? Großartig! Ein paar Tage Herumprobieren und du bist startklar – es ist sehr ähnlich zu Sequelize.
-
-Das Gleiche gilt für GitLab, jQuery, Ruby on Rails, PHP, TypeScript … Web- und Softwareentwicklung ist *riesig* und du musst ständig dazulernen. Deshalb sind die Grundlagen und Kernkonzepte so wichtig.
