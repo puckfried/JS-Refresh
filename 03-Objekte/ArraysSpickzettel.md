@@ -1,6 +1,8 @@
 # JavaScript Arrays Spickzettel
 
-Ein paar zusätzliche Infis zu Arrays, [hier ist unser Live-Coding](./live.js) 
+
+Ein paar zusätzliche Infos zu Arrays, [hier ist unser Live-Coding](./live.js) 
+
 ---
 
 ## Navigation
