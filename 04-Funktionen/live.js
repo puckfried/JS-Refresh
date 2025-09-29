@@ -99,7 +99,7 @@ for(let i=0; i<messages.length;i++ ){
 console.log(nachrichten)
 
 // Variante map mit Arrow-Funktion
-const nachrichtenMitMap = messages.map( (e) => e.content )
+const nachrichtenMitMap = messages.map( (e) => { return {content: e.content, date: e.date} } )
 console.log(nachrichtenMitMap)
 
 
@@ -108,7 +108,7 @@ console.log(nachrichtenMitMap)
 function nachrichtUndDatum(e){
     const result = { 
         nachricht: e.content,
-        datum: e.content
+        datum: e.date
     }
 
     return result
