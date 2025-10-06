@@ -1,12 +1,18 @@
-function Header(){
+function Header({title, counter}){
+
+    // Wie bekomme ich titel aus props
+    // const title = props.title
+    
+
+    
 
     return (
        <header>
-        <h1>Willkommen</h1>
+        <h1>{title}</h1>
         <ul>
           <li>Kontakt</li>
           <li>Bilder</li>
-          <li>Über uns</li>
+          <li>Counter: {counter}</li>
         </ul>
       </header>
     )
