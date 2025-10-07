@@ -1,6 +1,6 @@
 function Header({title, counter}){
 
-    // Wie bekomme ich titel aus props
+    // Wie bekomme ich titel aus props oder kürzer siehe oben
     // const title = props.title
     
 

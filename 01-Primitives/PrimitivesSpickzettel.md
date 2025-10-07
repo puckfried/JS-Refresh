@@ -1,7 +1,7 @@
 # JavaScript Primitives Spickzettel
 
 - [schaut auch gerne in das LiveCoding](./primitives.js)
-
+- [hier gibt es passende kleine Aufgaben](./Aufgaben.md)
 
 ## 1. Was sind Primitives?
 Primitives sind **unveränderliche** (immutable) Datentypen in JavaScript. Dazu gehören:
